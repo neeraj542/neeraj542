@@ -2,7 +2,7 @@
 
 Software engineer working on cloud-native systems, Go, Python, and AI infrastructure.
 
-I work for platforms and AI engineering. Outside work, I contribute to Kubernetes and CNCF projects. I hold a Master's in Computer Science from NIT Bhopal.
+I work on platform and AI engineering. Outside work, I contribute to Kubernetes and CNCF projects. I hold a Master's in Computer Science from NIT Bhopal.
 
 Open to remote roles and contract work.
 
