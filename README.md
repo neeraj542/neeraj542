@@ -2,7 +2,7 @@
 
 Software engineer working on cloud-native systems, Go, Python, and AI infrastructure.
 
-I work at Trianz on platform and AI engineering. Outside work, I contribute to Kubernetes and CNCF projects. I hold a Master's in Computer Science from NIT Bhopal.
+I work for platforms and AI engineering. Outside work, I contribute to Kubernetes and CNCF projects. I hold a Master's in Computer Science from NIT Bhopal.
 
 Open to remote roles and contract work.
 
@@ -28,6 +28,4 @@ Go, Python, Java, TypeScript, Bash, Kubernetes, Docker, AWS, Terraform, OpenTele
 ## Contact
 
 - Email: [neerajmeena.nitbhopal@gmail.com](mailto:neerajmeena.nitbhopal@gmail.com)
-- LinkedIn: [linkedin.com/in/kumar-neeraj-2019](https://linkedin.com/in/kumar-neeraj-2019/)
-- X: [@51xneeraj](https://x.com/51xneeraj)
 - Writing: [neerajmeena.hashnode.dev](https://neerajmeena.hashnode.dev/)
