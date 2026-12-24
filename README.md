@@ -23,7 +23,7 @@ Selected merged pull requests:
 
 ## Tools
 
-Go, Python, Java, TypeScript, Bash, Kubernetes, Docker, AWS, Terraform, OpenTelemetry, Linux.
+Go, Python, Java, TypeScript, C++, Bash, Kubernetes, Docker, AWS, Terraform, OpenTelemetry, Linux.
 
 ## Contact
 
